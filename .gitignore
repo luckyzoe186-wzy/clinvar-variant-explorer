@@ -1,0 +1,25 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+*.key
+.streamlit/secrets.toml
+
+# --- Raw / large data: re-download with src/download_clinvar.py ---
+data/raw/
+*.txt.gz
+*.tsv.gz
+*.vcf.gz
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
+.claude/

@@ -1,0 +1,2900 @@
+{
+ "ABCD1": {
+  "accession": "P33897",
+  "length": 745,
+  "domains": [
+   {
+    "name": "ABC transmembrane type-1",
+    "start": 94,
+    "end": 386
+   },
+   {
+    "name": "ABC transporter",
+    "start": 474,
+    "end": 700
+   }
+  ]
+ },
+ "ACTA2": {
+  "accession": "P62736",
+  "length": 377,
+  "domains": []
+ },
+ "ACTC1": {
+  "accession": "P68032",
+  "length": 377,
+  "domains": []
+ },
+ "ACVRL1": {
+  "accession": "P37023",
+  "length": 503,
+  "domains": [
+   {
+    "name": "GS",
+    "start": 172,
+    "end": 201
+   },
+   {
+    "name": "Protein kinase",
+    "start": 202,
+    "end": 492
+   }
+  ]
+ },
+ "APC": {
+  "accession": "P25054",
+  "length": 2843,
+  "domains": []
+ },
+ "APOB": {
+  "accession": "P04114",
+  "length": 4563,
+  "domains": [
+   {
+    "name": "Vitellogenin",
+    "start": 46,
+    "end": 672
+   }
+  ]
+ },
+ "ATP7B": {
+  "accession": "P35670",
+  "length": 1465,
+  "domains": [
+   {
+    "name": "HMA 1",
+    "start": 58,
+    "end": 124
+   },
+   {
+    "name": "HMA 2",
+    "start": 143,
+    "end": 209
+   },
+   {
+    "name": "HMA 3",
+    "start": 257,
+    "end": 323
+   },
+   {
+    "name": "HMA 4",
+    "start": 359,
+    "end": 425
+   },
+   {
+    "name": "HMA 5",
+    "start": 488,
+    "end": 554
+   },
+   {
+    "name": "HMA 6",
+    "start": 564,
+    "end": 630
+   }
+  ]
+ },
+ "BAG3": {
+  "accession": "O95817",
+  "length": 575,
+  "domains": [
+   {
+    "name": "WW 1",
+    "start": 20,
+    "end": 54
+   },
+   {
+    "name": "WW 2",
+    "start": 124,
+    "end": 154
+   },
+   {
+    "name": "BAG",
+    "start": 421,
+    "end": 498
+   }
+  ]
+ },
+ "BMPR1A": {
+  "accession": "P36894",
+  "length": 532,
+  "domains": [
+   {
+    "name": "GS",
+    "start": 204,
+    "end": 233
+   },
+   {
+    "name": "Protein kinase",
+    "start": 234,
+    "end": 525
+   }
+  ]
+ },
+ "BRCA1": {
+  "accession": "P38398",
+  "length": 1863,
+  "domains": [
+   {
+    "name": "BRCT 1",
+    "start": 1642,
+    "end": 1736
+   },
+   {
+    "name": "BRCT 2",
+    "start": 1756,
+    "end": 1855
+   },
+   {
+    "name": "RING-type",
+    "start": 24,
+    "end": 65
+   }
+  ]
+ },
+ "BRCA2": {
+  "accession": "P51587",
+  "length": 3418,
+  "domains": []
+ },
+ "BTD": {
+  "accession": "P43251",
+  "length": 523,
+  "domains": [
+   {
+    "name": "CN hydrolase",
+    "start": 52,
+    "end": 331
+   }
+  ]
+ },
+ "CACNA1S": {
+  "accession": "Q13698",
+  "length": 1873,
+  "domains": []
+ },
+ "CALM1": {
+  "accession": "P0DP23",
+  "length": 149,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 8,
+    "end": 43
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 44,
+    "end": 79
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 81,
+    "end": 116
+   },
+   {
+    "name": "EF-hand 4",
+    "start": 117,
+    "end": 149
+   }
+  ]
+ },
+ "CALM2": {
+  "accession": "P0DP24",
+  "length": 149,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 8,
+    "end": 43
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 44,
+    "end": 79
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 81,
+    "end": 116
+   },
+   {
+    "name": "EF-hand 4",
+    "start": 117,
+    "end": 149
+   }
+  ]
+ },
+ "CALM3": {
+  "accession": "P0DP25",
+  "length": 149,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 8,
+    "end": 43
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 44,
+    "end": 79
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 81,
+    "end": 116
+   },
+   {
+    "name": "EF-hand 4",
+    "start": 117,
+    "end": 149
+   }
+  ]
+ },
+ "CASQ2": {
+  "accession": "O14958",
+  "length": 399,
+  "domains": []
+ },
+ "COL3A1": {
+  "accession": "P02461",
+  "length": 1466,
+  "domains": [
+   {
+    "name": "VWFC",
+    "start": 30,
+    "end": 89
+   },
+   {
+    "name": "Fibrillar collagen NC1",
+    "start": 1232,
+    "end": 1466
+   }
+  ]
+ },
+ "CYP27A1": {
+  "accession": "Q02318",
+  "length": 531,
+  "domains": []
+ },
+ "DES": {
+  "accession": "P17661",
+  "length": 470,
+  "domains": [
+   {
+    "name": "IF rod",
+    "start": 108,
+    "end": 416
+   }
+  ]
+ },
+ "DSC2": {
+  "accession": "Q02487",
+  "length": 901,
+  "domains": [
+   {
+    "name": "Cadherin 1",
+    "start": 136,
+    "end": 243
+   },
+   {
+    "name": "Cadherin 2",
+    "start": 244,
+    "end": 355
+   },
+   {
+    "name": "Cadherin 3",
+    "start": 356,
+    "end": 471
+   },
+   {
+    "name": "Cadherin 4",
+    "start": 472,
+    "end": 579
+   },
+   {
+    "name": "Cadherin 5",
+    "start": 580,
+    "end": 694
+   }
+  ]
+ },
+ "DSG2": {
+  "accession": "Q14126",
+  "length": 1118,
+  "domains": [
+   {
+    "name": "Cadherin 1",
+    "start": 50,
+    "end": 160
+   },
+   {
+    "name": "Cadherin 2",
+    "start": 161,
+    "end": 273
+   },
+   {
+    "name": "Cadherin 3",
+    "start": 274,
+    "end": 388
+   },
+   {
+    "name": "Cadherin 4",
+    "start": 389,
+    "end": 503
+   }
+  ]
+ },
+ "DSP": {
+  "accession": "P15924",
+  "length": 2871,
+  "domains": [
+   {
+    "name": "SH3",
+    "start": 458,
+    "end": 515
+   }
+  ]
+ },
+ "ENG": {
+  "accession": "P17813",
+  "length": 658,
+  "domains": [
+   {
+    "name": "ZP",
+    "start": 363,
+    "end": 533
+   }
+  ]
+ },
+ "FBN1": {
+  "accession": "P35555",
+  "length": 2871,
+  "domains": [
+   {
+    "name": "EGF-like 1",
+    "start": 81,
+    "end": 112
+   },
+   {
+    "name": "EGF-like 2",
+    "start": 115,
+    "end": 146
+   },
+   {
+    "name": "EGF-like 3",
+    "start": 147,
+    "end": 178
+   },
+   {
+    "name": "TB 1",
+    "start": 184,
+    "end": 236
+   },
+   {
+    "name": "EGF-like 4; calcium-binding",
+    "start": 246,
+    "end": 287
+   },
+   {
+    "name": "EGF-like 5; calcium-binding",
+    "start": 288,
+    "end": 329
+   },
+   {
+    "name": "TB 2",
+    "start": 334,
+    "end": 389
+   },
+   {
+    "name": "EGF-like 6",
+    "start": 449,
+    "end": 489
+   },
+   {
+    "name": "EGF-like 7; calcium-binding",
+    "start": 490,
+    "end": 529
+   },
+   {
+    "name": "EGF-like 8; calcium-binding",
+    "start": 530,
+    "end": 571
+   },
+   {
+    "name": "EGF-like 9; calcium-binding",
+    "start": 572,
+    "end": 612
+   },
+   {
+    "name": "EGF-like 10; calcium-binding",
+    "start": 613,
+    "end": 653
+   },
+   {
+    "name": "TB 3",
+    "start": 659,
+    "end": 711
+   },
+   {
+    "name": "EGF-like 11; calcium-binding",
+    "start": 723,
+    "end": 764
+   },
+   {
+    "name": "EGF-like 12; calcium-binding",
+    "start": 765,
+    "end": 806
+   },
+   {
+    "name": "EGF-like 13; calcium-binding",
+    "start": 807,
+    "end": 846
+   },
+   {
+    "name": "TB 4",
+    "start": 851,
+    "end": 902
+   },
+   {
+    "name": "EGF-like 14; calcium-binding",
+    "start": 910,
+    "end": 951
+   },
+   {
+    "name": "TB 5",
+    "start": 956,
+    "end": 1008
+   },
+   {
+    "name": "EGF-like 15; calcium-binding",
+    "start": 1028,
+    "end": 1069
+   },
+   {
+    "name": "EGF-like 16; calcium-binding",
+    "start": 1070,
+    "end": 1112
+   },
+   {
+    "name": "EGF-like 17; calcium-binding",
+    "start": 1113,
+    "end": 1154
+   },
+   {
+    "name": "EGF-like 18; calcium-binding",
+    "start": 1155,
+    "end": 1196
+   },
+   {
+    "name": "EGF-like 19; calcium-binding",
+    "start": 1197,
+    "end": 1237
+   },
+   {
+    "name": "EGF-like 20; calcium-binding",
+    "start": 1238,
+    "end": 1279
+   },
+   {
+    "name": "EGF-like 21; calcium-binding",
+    "start": 1280,
+    "end": 1321
+   },
+   {
+    "name": "EGF-like 22; calcium-binding",
+    "start": 1322,
+    "end": 1362
+   },
+   {
+    "name": "EGF-like 23; calcium-binding",
+    "start": 1363,
+    "end": 1403
+   },
+   {
+    "name": "EGF-like 24; calcium-binding",
+    "start": 1404,
+    "end": 1445
+   },
+   {
+    "name": "EGF-like 25; calcium-binding",
+    "start": 1446,
+    "end": 1486
+   },
+   {
+    "name": "EGF-like 26; calcium-binding",
+    "start": 1487,
+    "end": 1527
+   },
+   {
+    "name": "TB 6",
+    "start": 1532,
+    "end": 1589
+   },
+   {
+    "name": "EGF-like 27; calcium-binding",
+    "start": 1606,
+    "end": 1647
+   },
+   {
+    "name": "EGF-like 28; calcium-binding",
+    "start": 1648,
+    "end": 1688
+   },
+   {
+    "name": "TB 7",
+    "start": 1693,
+    "end": 1748
+   },
+   {
+    "name": "EGF-like 29; calcium-binding",
+    "start": 1766,
+    "end": 1807
+   },
+   {
+    "name": "EGF-like 30; calcium-binding",
+    "start": 1808,
+    "end": 1848
+   },
+   {
+    "name": "EGF-like 31; calcium-binding",
+    "start": 1849,
+    "end": 1890
+   },
+   {
+    "name": "EGF-like 32; calcium-binding",
+    "start": 1891,
+    "end": 1929
+   },
+   {
+    "name": "EGF-like 33; calcium-binding",
+    "start": 1930,
+    "end": 1972
+   },
+   {
+    "name": "EGF-like 34; calcium-binding",
+    "start": 1973,
+    "end": 2012
+   },
+   {
+    "name": "EGF-like 35; calcium-binding",
+    "start": 2013,
+    "end": 2054
+   },
+   {
+    "name": "TB 8",
+    "start": 2059,
+    "end": 2111
+   },
+   {
+    "name": "EGF-like 36; calcium-binding",
+    "start": 2127,
+    "end": 2165
+   },
+   {
+    "name": "EGF-like 37; calcium-binding",
+    "start": 2166,
+    "end": 2205
+   },
+   {
+    "name": "EGF-like 38; calcium-binding",
+    "start": 2206,
+    "end": 2246
+   },
+   {
+    "name": "EGF-like 39; calcium-binding",
+    "start": 2247,
+    "end": 2290
+   },
+   {
+    "name": "EGF-like 40; calcium-binding",
+    "start": 2291,
+    "end": 2332
+   },
+   {
+    "name": "TB 9",
+    "start": 2337,
+    "end": 2390
+   },
+   {
+    "name": "EGF-like 41; calcium-binding",
+    "start": 2402,
+    "end": 2443
+   },
+   {
+    "name": "EGF-like 42; calcium-binding",
+    "start": 2444,
+    "end": 2484
+   },
+   {
+    "name": "EGF-like 43; calcium-binding",
+    "start": 2485,
+    "end": 2523
+   },
+   {
+    "name": "EGF-like 44; calcium-binding",
+    "start": 2524,
+    "end": 2566
+   },
+   {
+    "name": "EGF-like 45; calcium-binding",
+    "start": 2567,
+    "end": 2606
+   },
+   {
+    "name": "EGF-like 46; calcium-binding",
+    "start": 2607,
+    "end": 2647
+   },
+   {
+    "name": "EGF-like 47; calcium-binding",
+    "start": 2648,
+    "end": 2687
+   }
+  ]
+ },
+ "FLNC": {
+  "accession": "Q14315",
+  "length": 2725,
+  "domains": [
+   {
+    "name": "Calponin-homology (CH) 1",
+    "start": 36,
+    "end": 142
+   },
+   {
+    "name": "Calponin-homology (CH) 2",
+    "start": 159,
+    "end": 262
+   }
+  ]
+ },
+ "GAA": {
+  "accession": "P10253",
+  "length": 952,
+  "domains": [
+   {
+    "name": "P-type",
+    "start": 80,
+    "end": 131
+   }
+  ]
+ },
+ "GLA": {
+  "accession": "P06280",
+  "length": 429,
+  "domains": []
+ },
+ "HFE": {
+  "accession": "Q30201",
+  "length": 348,
+  "domains": [
+   {
+    "name": "Ig-like C1-type",
+    "start": 207,
+    "end": 298
+   }
+  ]
+ },
+ "HNF1A": {
+  "accession": "P20823",
+  "length": 631,
+  "domains": [
+   {
+    "name": "HNF-p1",
+    "start": 1,
+    "end": 32
+   },
+   {
+    "name": "POU-specific atypical",
+    "start": 87,
+    "end": 182
+   },
+   {
+    "name": "Homeobox; HNF1-type",
+    "start": 199,
+    "end": 279
+   }
+  ]
+ },
+ "KCNH2": {
+  "accession": "Q12809",
+  "length": 1159,
+  "domains": [
+   {
+    "name": "PAS",
+    "start": 41,
+    "end": 70
+   },
+   {
+    "name": "PAC",
+    "start": 92,
+    "end": 144
+   }
+  ]
+ },
+ "KCNQ1": {
+  "accession": "P51787",
+  "length": 676,
+  "domains": []
+ },
+ "LDLR": {
+  "accession": "P01130",
+  "length": 860,
+  "domains": [
+   {
+    "name": "LDL-receptor class A 1",
+    "start": 25,
+    "end": 65
+   },
+   {
+    "name": "LDL-receptor class A 2",
+    "start": 66,
+    "end": 106
+   },
+   {
+    "name": "LDL-receptor class A 3",
+    "start": 107,
+    "end": 145
+   },
+   {
+    "name": "LDL-receptor class A 4",
+    "start": 146,
+    "end": 186
+   },
+   {
+    "name": "LDL-receptor class A 5",
+    "start": 195,
+    "end": 233
+   },
+   {
+    "name": "LDL-receptor class A 6",
+    "start": 234,
+    "end": 272
+   },
+   {
+    "name": "LDL-receptor class A 7",
+    "start": 274,
+    "end": 313
+   },
+   {
+    "name": "EGF-like 1",
+    "start": 314,
+    "end": 353
+   },
+   {
+    "name": "EGF-like 2; calcium-binding",
+    "start": 354,
+    "end": 393
+   },
+   {
+    "name": "EGF-like 3",
+    "start": 663,
+    "end": 712
+   }
+  ]
+ },
+ "LMNA": {
+  "accession": "P02545",
+  "length": 664,
+  "domains": [
+   {
+    "name": "IF rod",
+    "start": 31,
+    "end": 387
+   },
+   {
+    "name": "LTD",
+    "start": 428,
+    "end": 545
+   }
+  ]
+ },
+ "MAX": {
+  "accession": "P61244",
+  "length": 160,
+  "domains": [
+   {
+    "name": "bHLH",
+    "start": 23,
+    "end": 74
+   }
+  ]
+ },
+ "MEN1": {
+  "accession": "O00255",
+  "length": 610,
+  "domains": []
+ },
+ "MLH1": {
+  "accession": "P40692",
+  "length": 756,
+  "domains": []
+ },
+ "MSH2": {
+  "accession": "P43246",
+  "length": 934,
+  "domains": []
+ },
+ "MSH6": {
+  "accession": "P52701",
+  "length": 1360,
+  "domains": [
+   {
+    "name": "PWWP",
+    "start": 92,
+    "end": 154
+   }
+  ]
+ },
+ "MUTYH": {
+  "accession": "Q9UIF7",
+  "length": 546,
+  "domains": [
+   {
+    "name": "Nudix hydrolase",
+    "start": 364,
+    "end": 495
+   }
+  ]
+ },
+ "MYBPC3": {
+  "accession": "Q14896",
+  "length": 1274,
+  "domains": [
+   {
+    "name": "Ig-like C2-type 1",
+    "start": 153,
+    "end": 256
+   },
+   {
+    "name": "Ig-like C2-type 2",
+    "start": 362,
+    "end": 452
+   },
+   {
+    "name": "Ig-like C2-type 3",
+    "start": 453,
+    "end": 543
+   },
+   {
+    "name": "Ig-like C2-type 4",
+    "start": 544,
+    "end": 633
+   },
+   {
+    "name": "Ig-like C2-type 5",
+    "start": 645,
+    "end": 771
+   },
+   {
+    "name": "Fibronectin type-III 1",
+    "start": 774,
+    "end": 870
+   },
+   {
+    "name": "Fibronectin type-III 2",
+    "start": 872,
+    "end": 967
+   },
+   {
+    "name": "Ig-like C2-type 6",
+    "start": 971,
+    "end": 1065
+   },
+   {
+    "name": "Fibronectin type-III 3",
+    "start": 1068,
+    "end": 1163
+   },
+   {
+    "name": "Ig-like C2-type 7",
+    "start": 1181,
+    "end": 1274
+   }
+  ]
+ },
+ "MYH11": {
+  "accession": "P35749",
+  "length": 1972,
+  "domains": [
+   {
+    "name": "Myosin N-terminal SH3-like",
+    "start": 31,
+    "end": 81
+   },
+   {
+    "name": "Myosin motor",
+    "start": 85,
+    "end": 783
+   },
+   {
+    "name": "IQ",
+    "start": 786,
+    "end": 815
+   }
+  ]
+ },
+ "MYH7": {
+  "accession": "P12883",
+  "length": 1935,
+  "domains": [
+   {
+    "name": "Myosin N-terminal SH3-like",
+    "start": 32,
+    "end": 81
+   },
+   {
+    "name": "Myosin motor",
+    "start": 85,
+    "end": 778
+   },
+   {
+    "name": "IQ",
+    "start": 781,
+    "end": 810
+   }
+  ]
+ },
+ "MYL2": {
+  "accession": "P10916",
+  "length": 166,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 24,
+    "end": 59
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 94,
+    "end": 129
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 130,
+    "end": 165
+   }
+  ]
+ },
+ "MYL3": {
+  "accession": "P08590",
+  "length": 195,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 49,
+    "end": 86
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 128,
+    "end": 163
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 163,
+    "end": 195
+   }
+  ]
+ },
+ "NF2": {
+  "accession": "P35240",
+  "length": 595,
+  "domains": [
+   {
+    "name": "FERM",
+    "start": 22,
+    "end": 311
+   }
+  ]
+ },
+ "OTC": {
+  "accession": "P00480",
+  "length": 354,
+  "domains": []
+ },
+ "PALB2": {
+  "accession": "Q86YC2",
+  "length": 1186,
+  "domains": []
+ },
+ "PCSK9": {
+  "accession": "Q8NBP7",
+  "length": 692,
+  "domains": [
+   {
+    "name": "Inhibitor I9",
+    "start": 77,
+    "end": 149
+   },
+   {
+    "name": "Peptidase S8",
+    "start": 155,
+    "end": 461
+   }
+  ]
+ },
+ "PKP2": {
+  "accession": "Q99959",
+  "length": 881,
+  "domains": []
+ },
+ "PLN": {
+  "accession": "P26678",
+  "length": 52,
+  "domains": []
+ },
+ "PMS2": {
+  "accession": "P54278",
+  "length": 862,
+  "domains": []
+ },
+ "PRKAG2": {
+  "accession": "Q9UGJ0",
+  "length": 569,
+  "domains": [
+   {
+    "name": "CBS 1",
+    "start": 275,
+    "end": 335
+   },
+   {
+    "name": "CBS 2",
+    "start": 357,
+    "end": 415
+   },
+   {
+    "name": "CBS 3",
+    "start": 430,
+    "end": 492
+   },
+   {
+    "name": "CBS 4",
+    "start": 504,
+    "end": 562
+   }
+  ]
+ },
+ "PTEN": {
+  "accession": "P60484",
+  "length": 403,
+  "domains": [
+   {
+    "name": "Phosphatase tensin-type",
+    "start": 14,
+    "end": 185
+   },
+   {
+    "name": "C2 tensin-type",
+    "start": 190,
+    "end": 350
+   }
+  ]
+ },
+ "RB1": {
+  "accession": "P06400",
+  "length": 928,
+  "domains": []
+ },
+ "RBM20": {
+  "accession": "Q5T481",
+  "length": 1227,
+  "domains": [
+   {
+    "name": "RRM",
+    "start": 518,
+    "end": 593
+   },
+   {
+    "name": "U1-type",
+    "start": 409,
+    "end": 443
+   },
+   {
+    "name": "Matrin-type",
+    "start": 1161,
+    "end": 1192
+   }
+  ]
+ },
+ "RET": {
+  "accession": "P07949",
+  "length": 1114,
+  "domains": [
+   {
+    "name": "Cadherin",
+    "start": 168,
+    "end": 272
+   },
+   {
+    "name": "Protein kinase",
+    "start": 724,
+    "end": 1016
+   }
+  ]
+ },
+ "RPE65": {
+  "accession": "Q16518",
+  "length": 533,
+  "domains": []
+ },
+ "RYR1": {
+  "accession": "P21817",
+  "length": 5038,
+  "domains": [
+   {
+    "name": "MIR 1",
+    "start": 97,
+    "end": 152
+   },
+   {
+    "name": "MIR 2",
+    "start": 159,
+    "end": 204
+   },
+   {
+    "name": "MIR 3",
+    "start": 210,
+    "end": 264
+   },
+   {
+    "name": "MIR 4",
+    "start": 270,
+    "end": 327
+   },
+   {
+    "name": "MIR 5",
+    "start": 335,
+    "end": 392
+   },
+   {
+    "name": "B30.2/SPRY 1",
+    "start": 581,
+    "end": 797
+   },
+   {
+    "name": "B30.2/SPRY 2",
+    "start": 1013,
+    "end": 1208
+   },
+   {
+    "name": "B30.2/SPRY 3",
+    "start": 1356,
+    "end": 1570
+   },
+   {
+    "name": "EF-hand",
+    "start": 4074,
+    "end": 4102
+   }
+  ]
+ },
+ "RYR2": {
+  "accession": "Q92736",
+  "length": 4967,
+  "domains": [
+   {
+    "name": "MIR 1",
+    "start": 110,
+    "end": 165
+   },
+   {
+    "name": "MIR 2",
+    "start": 172,
+    "end": 217
+   },
+   {
+    "name": "MIR 3",
+    "start": 225,
+    "end": 280
+   },
+   {
+    "name": "MIR 4",
+    "start": 286,
+    "end": 343
+   },
+   {
+    "name": "MIR 5",
+    "start": 351,
+    "end": 408
+   },
+   {
+    "name": "B30.2/SPRY 1",
+    "start": 599,
+    "end": 809
+   },
+   {
+    "name": "B30.2/SPRY 2",
+    "start": 1025,
+    "end": 1222
+   },
+   {
+    "name": "B30.2/SPRY 3",
+    "start": 1337,
+    "end": 1562
+   }
+  ]
+ },
+ "SCN5A": {
+  "accession": "Q14524",
+  "length": 2016,
+  "domains": [
+   {
+    "name": "IQ",
+    "start": 1901,
+    "end": 1930
+   }
+  ]
+ },
+ "SDHAF2": {
+  "accession": "Q9NX18",
+  "length": 166,
+  "domains": []
+ },
+ "SDHB": {
+  "accession": "P21912",
+  "length": 280,
+  "domains": [
+   {
+    "name": "2Fe-2S ferredoxin-type",
+    "start": 40,
+    "end": 133
+   },
+   {
+    "name": "4Fe-4S ferredoxin-type",
+    "start": 176,
+    "end": 206
+   }
+  ]
+ },
+ "SDHC": {
+  "accession": "Q99643",
+  "length": 169,
+  "domains": []
+ },
+ "SDHD": {
+  "accession": "O14521",
+  "length": 159,
+  "domains": []
+ },
+ "SMAD3": {
+  "accession": "P84022",
+  "length": 425,
+  "domains": [
+   {
+    "name": "MH1",
+    "start": 10,
+    "end": 136
+   },
+   {
+    "name": "MH2",
+    "start": 232,
+    "end": 425
+   }
+  ]
+ },
+ "SMAD4": {
+  "accession": "Q13485",
+  "length": 552,
+  "domains": [
+   {
+    "name": "MH1",
+    "start": 18,
+    "end": 142
+   },
+   {
+    "name": "MH2",
+    "start": 323,
+    "end": 552
+   }
+  ]
+ },
+ "STK11": {
+  "accession": "Q15831",
+  "length": 433,
+  "domains": [
+   {
+    "name": "Protein kinase",
+    "start": 49,
+    "end": 309
+   }
+  ]
+ },
+ "TGFBR1": {
+  "accession": "P36897",
+  "length": 503,
+  "domains": [
+   {
+    "name": "GS",
+    "start": 175,
+    "end": 204
+   },
+   {
+    "name": "Protein kinase",
+    "start": 205,
+    "end": 495
+   }
+  ]
+ },
+ "TGFBR2": {
+  "accession": "P37173",
+  "length": 567,
+  "domains": [
+   {
+    "name": "Protein kinase",
+    "start": 244,
+    "end": 544
+   }
+  ]
+ },
+ "TMEM127": {
+  "accession": "O75204",
+  "length": 238,
+  "domains": []
+ },
+ "TMEM43": {
+  "accession": "Q9BTV4",
+  "length": 400,
+  "domains": []
+ },
+ "TNNC1": {
+  "accession": "P63316",
+  "length": 161,
+  "domains": [
+   {
+    "name": "EF-hand 1",
+    "start": 16,
+    "end": 51
+   },
+   {
+    "name": "EF-hand 2",
+    "start": 52,
+    "end": 87
+   },
+   {
+    "name": "EF-hand 3",
+    "start": 92,
+    "end": 127
+   },
+   {
+    "name": "EF-hand 4",
+    "start": 128,
+    "end": 161
+   }
+  ]
+ },
+ "TNNI3": {
+  "accession": "P19429",
+  "length": 210,
+  "domains": []
+ },
+ "TNNT2": {
+  "accession": "P45379",
+  "length": 298,
+  "domains": []
+ },
+ "TP53": {
+  "accession": "P04637",
+  "length": 393,
+  "domains": [
+   {
+    "name": "DNA binding",
+    "start": 102,
+    "end": 292
+   }
+  ]
+ },
+ "TPM1": {
+  "accession": "P09493",
+  "length": 284,
+  "domains": []
+ },
+ "TRDN": {
+  "accession": "Q13061",
+  "length": 729,
+  "domains": []
+ },
+ "TSC1": {
+  "accession": "Q92574",
+  "length": 1164,
+  "domains": []
+ },
+ "TSC2": {
+  "accession": "P49815",
+  "length": 1807,
+  "domains": [
+   {
+    "name": "Rap-GAP",
+    "start": 1531,
+    "end": 1758
+   }
+  ]
+ },
+ "TTN": {
+  "accession": "Q8WZ42",
+  "length": 34350,
+  "domains": [
+   {
+    "name": "Ig-like 1",
+    "start": 6,
+    "end": 96
+   },
+   {
+    "name": "Ig-like 2",
+    "start": 104,
+    "end": 192
+   },
+   {
+    "name": "Ig-like 3",
+    "start": 943,
+    "end": 1031
+   },
+   {
+    "name": "Ig-like 4",
+    "start": 1082,
+    "end": 1172
+   },
+   {
+    "name": "Ig-like 5",
+    "start": 1291,
+    "end": 1382
+   },
+   {
+    "name": "Ig-like 6",
+    "start": 1457,
+    "end": 1546
+   },
+   {
+    "name": "Ig-like 7",
+    "start": 1556,
+    "end": 1646
+   },
+   {
+    "name": "Ig-like 8",
+    "start": 1703,
+    "end": 1793
+   },
+   {
+    "name": "Ig-like 9",
+    "start": 1841,
+    "end": 1928
+   },
+   {
+    "name": "Ig-like 10",
+    "start": 2078,
+    "end": 2167
+   },
+   {
+    "name": "Ig-like 11",
+    "start": 2171,
+    "end": 2262
+   },
+   {
+    "name": "Ig-like 12",
+    "start": 2264,
+    "end": 2354
+   },
+   {
+    "name": "Ig-like 13",
+    "start": 2353,
+    "end": 2443
+   },
+   {
+    "name": "Ig-like 14",
+    "start": 2430,
+    "end": 2529
+   },
+   {
+    "name": "Ig-like 15",
+    "start": 2620,
+    "end": 2703
+   },
+   {
+    "name": "Ig-like 16",
+    "start": 2880,
+    "end": 2965
+   },
+   {
+    "name": "Ig-like 17",
+    "start": 2968,
+    "end": 3050
+   },
+   {
+    "name": "Ig-like 18",
+    "start": 3058,
+    "end": 3141
+   },
+   {
+    "name": "Ig-like 19",
+    "start": 3239,
+    "end": 3327
+   },
+   {
+    "name": "Ig-like 20",
+    "start": 3344,
+    "end": 3432
+   },
+   {
+    "name": "Ig-like 21",
+    "start": 3503,
+    "end": 3586
+   },
+   {
+    "name": "Ig-like 22",
+    "start": 3621,
+    "end": 3712
+   },
+   {
+    "name": "Ig-like 23",
+    "start": 4289,
+    "end": 4376
+   },
+   {
+    "name": "Ig-like 24",
+    "start": 4383,
+    "end": 4471
+   },
+   {
+    "name": "Ig-like 25",
+    "start": 4478,
+    "end": 4566
+   },
+   {
+    "name": "Ig-like 26",
+    "start": 4571,
+    "end": 4659
+   },
+   {
+    "name": "Ig-like 27",
+    "start": 4664,
+    "end": 4753
+   },
+   {
+    "name": "Ig-like 28",
+    "start": 4758,
+    "end": 4846
+   },
+   {
+    "name": "Ig-like 29",
+    "start": 4851,
+    "end": 4936
+   },
+   {
+    "name": "Ig-like 30",
+    "start": 4943,
+    "end": 5032
+   },
+   {
+    "name": "Ig-like 31",
+    "start": 5040,
+    "end": 5128
+   },
+   {
+    "name": "Ig-like 32",
+    "start": 5133,
+    "end": 5221
+   },
+   {
+    "name": "Ig-like 33",
+    "start": 5225,
+    "end": 5314
+   },
+   {
+    "name": "Ig-like 34",
+    "start": 5320,
+    "end": 5408
+   },
+   {
+    "name": "Ig-like 35",
+    "start": 5413,
+    "end": 5501
+   },
+   {
+    "name": "Ig-like 36",
+    "start": 5505,
+    "end": 5594
+   },
+   {
+    "name": "Ig-like 37",
+    "start": 5602,
+    "end": 5690
+   },
+   {
+    "name": "Ig-like 38",
+    "start": 5695,
+    "end": 5783
+   },
+   {
+    "name": "Ig-like 39",
+    "start": 5788,
+    "end": 5877
+   },
+   {
+    "name": "Ig-like 40",
+    "start": 5882,
+    "end": 5970
+   },
+   {
+    "name": "Ig-like 41",
+    "start": 5975,
+    "end": 6063
+   },
+   {
+    "name": "Ig-like 42",
+    "start": 6067,
+    "end": 6156
+   },
+   {
+    "name": "Ig-like 43",
+    "start": 6164,
+    "end": 6252
+   },
+   {
+    "name": "Ig-like 44",
+    "start": 6257,
+    "end": 6347
+   },
+   {
+    "name": "Ig-like 45",
+    "start": 6350,
+    "end": 6440
+   },
+   {
+    "name": "Ig-like 46",
+    "start": 6444,
+    "end": 6534
+   },
+   {
+    "name": "Ig-like 47",
+    "start": 6537,
+    "end": 6626
+   },
+   {
+    "name": "Ig-like 48",
+    "start": 6630,
+    "end": 6721
+   },
+   {
+    "name": "Ig-like 49",
+    "start": 6727,
+    "end": 6815
+   },
+   {
+    "name": "Ig-like 50",
+    "start": 6820,
+    "end": 6908
+   },
+   {
+    "name": "Ig-like 51",
+    "start": 6912,
+    "end": 7001
+   },
+   {
+    "name": "Ig-like 52",
+    "start": 7005,
+    "end": 7093
+   },
+   {
+    "name": "Ig-like 53",
+    "start": 7102,
+    "end": 7190
+   },
+   {
+    "name": "Ig-like 54",
+    "start": 7198,
+    "end": 7286
+   },
+   {
+    "name": "Ig-like 55",
+    "start": 7291,
+    "end": 7380
+   },
+   {
+    "name": "Ig-like 56",
+    "start": 7385,
+    "end": 7473
+   },
+   {
+    "name": "Ig-like 57",
+    "start": 7478,
+    "end": 7567
+   },
+   {
+    "name": "Ig-like 58",
+    "start": 7571,
+    "end": 7662
+   },
+   {
+    "name": "Ig-like 59",
+    "start": 7668,
+    "end": 7756
+   },
+   {
+    "name": "Ig-like 60",
+    "start": 7761,
+    "end": 7849
+   },
+   {
+    "name": "Ig-like 61",
+    "start": 7853,
+    "end": 7942
+   },
+   {
+    "name": "Ig-like 62",
+    "start": 7946,
+    "end": 8035
+   },
+   {
+    "name": "Ig-like 63",
+    "start": 8042,
+    "end": 8133
+   },
+   {
+    "name": "Ig-like 64",
+    "start": 8138,
+    "end": 8229
+   },
+   {
+    "name": "Ig-like 65",
+    "start": 8232,
+    "end": 8321
+   },
+   {
+    "name": "Ig-like 66",
+    "start": 8326,
+    "end": 8414
+   },
+   {
+    "name": "Ig-like 67",
+    "start": 8419,
+    "end": 8508
+   },
+   {
+    "name": "Ig-like 68",
+    "start": 8512,
+    "end": 8603
+   },
+   {
+    "name": "Ig-like 69",
+    "start": 8609,
+    "end": 8697
+   },
+   {
+    "name": "Ig-like 70",
+    "start": 8702,
+    "end": 8790
+   },
+   {
+    "name": "Ig-like 71",
+    "start": 8794,
+    "end": 8883
+   },
+   {
+    "name": "Ig-like 72",
+    "start": 8888,
+    "end": 8976
+   },
+   {
+    "name": "Ig-like 73",
+    "start": 8984,
+    "end": 9074
+   },
+   {
+    "name": "Ig-like 74",
+    "start": 9079,
+    "end": 9168
+   },
+   {
+    "name": "Ig-like 75",
+    "start": 9176,
+    "end": 9265
+   },
+   {
+    "name": "Ig-like 76",
+    "start": 9272,
+    "end": 9361
+   },
+   {
+    "name": "Ig-like 77",
+    "start": 9366,
+    "end": 9470
+   },
+   {
+    "name": "Ig-like 78",
+    "start": 9660,
+    "end": 9755
+   },
+   {
+    "name": "Ig-like 79",
+    "start": 9760,
+    "end": 9851
+   },
+   {
+    "name": "Ig-like 80",
+    "start": 12041,
+    "end": 12133
+   },
+   {
+    "name": "Ig-like 81",
+    "start": 12138,
+    "end": 12222
+   },
+   {
+    "name": "Ig-like 82",
+    "start": 12233,
+    "end": 12318
+   },
+   {
+    "name": "Ig-like 83",
+    "start": 12499,
+    "end": 12584
+   },
+   {
+    "name": "Ig-like 84",
+    "start": 12590,
+    "end": 12672
+   },
+   {
+    "name": "Ig-like 85",
+    "start": 12766,
+    "end": 12850
+   },
+   {
+    "name": "Ig-like 86",
+    "start": 12945,
+    "end": 13032
+   },
+   {
+    "name": "Ig-like 87",
+    "start": 13120,
+    "end": 13206
+   },
+   {
+    "name": "Ig-like 88",
+    "start": 13210,
+    "end": 13295
+   },
+   {
+    "name": "Ig-like 89",
+    "start": 13299,
+    "end": 13384
+   },
+   {
+    "name": "Ig-like 90",
+    "start": 13388,
+    "end": 13478
+   },
+   {
+    "name": "Ig-like 91",
+    "start": 13479,
+    "end": 13562
+   },
+   {
+    "name": "Ig-like 92",
+    "start": 13565,
+    "end": 13655
+   },
+   {
+    "name": "Ig-like 93",
+    "start": 13659,
+    "end": 13748
+   },
+   {
+    "name": "Ig-like 94",
+    "start": 13749,
+    "end": 13833
+   },
+   {
+    "name": "Ig-like 95",
+    "start": 13927,
+    "end": 14012
+   },
+   {
+    "name": "Fibronectin type-III 1",
+    "start": 14019,
+    "end": 14114
+   },
+   {
+    "name": "Fibronectin type-III 2",
+    "start": 14120,
+    "end": 14215
+   },
+   {
+    "name": "Fibronectin type-III 3",
+    "start": 14221,
+    "end": 14316
+   },
+   {
+    "name": "Fibronectin type-III 4",
+    "start": 14417,
+    "end": 14513
+   },
+   {
+    "name": "Fibronectin type-III 5",
+    "start": 14517,
+    "end": 14614
+   },
+   {
+    "name": "Ig-like 96",
+    "start": 14615,
+    "end": 14708
+   },
+   {
+    "name": "Fibronectin type-III 6",
+    "start": 14713,
+    "end": 14806
+   },
+   {
+    "name": "Fibronectin type-III 7",
+    "start": 14812,
+    "end": 14907
+   },
+   {
+    "name": "Fibronectin type-III 8",
+    "start": 14913,
+    "end": 15007
+   },
+   {
+    "name": "Fibronectin type-III 9",
+    "start": 15010,
+    "end": 15107
+   },
+   {
+    "name": "Fibronectin type-III 10",
+    "start": 15113,
+    "end": 15207
+   },
+   {
+    "name": "Fibronectin type-III 11",
+    "start": 15214,
+    "end": 15310
+   },
+   {
+    "name": "Ig-like 97",
+    "start": 15314,
+    "end": 15402
+   },
+   {
+    "name": "Fibronectin type-III 12",
+    "start": 15409,
+    "end": 15503
+   },
+   {
+    "name": "Fibronectin type-III 13",
+    "start": 15509,
+    "end": 15604
+   },
+   {
+    "name": "Ig-like 98",
+    "start": 15608,
+    "end": 15724
+   },
+   {
+    "name": "Fibronectin type-III 14",
+    "start": 15731,
+    "end": 15826
+   },
+   {
+    "name": "Fibronectin type-III 15",
+    "start": 15832,
+    "end": 15926
+   },
+   {
+    "name": "Fibronectin type-III 16",
+    "start": 15929,
+    "end": 16025
+   },
+   {
+    "name": "Ig-like 99",
+    "start": 16029,
+    "end": 16119
+   },
+   {
+    "name": "Fibronectin type-III 17",
+    "start": 16126,
+    "end": 16218
+   },
+   {
+    "name": "Fibronectin type-III 18",
+    "start": 16224,
+    "end": 16318
+   },
+   {
+    "name": "Ig-like 100",
+    "start": 16322,
+    "end": 16420
+   },
+   {
+    "name": "Fibronectin type-III 19",
+    "start": 16427,
+    "end": 16522
+   },
+   {
+    "name": "Fibronectin type-III 20",
+    "start": 16528,
+    "end": 16628
+   },
+   {
+    "name": "Fibronectin type-III 21",
+    "start": 16634,
+    "end": 16734
+   },
+   {
+    "name": "Ig-like 101",
+    "start": 16727,
+    "end": 16834
+   },
+   {
+    "name": "Fibronectin type-III 22",
+    "start": 16841,
+    "end": 16934
+   },
+   {
+    "name": "Fibronectin type-III 23",
+    "start": 16941,
+    "end": 17041
+   },
+   {
+    "name": "Ig-like 102",
+    "start": 17044,
+    "end": 17139
+   },
+   {
+    "name": "Fibronectin type-III 24",
+    "start": 17147,
+    "end": 17240
+   },
+   {
+    "name": "Fibronectin type-III 25",
+    "start": 17246,
+    "end": 17345
+   },
+   {
+    "name": "Fibronectin type-III 26",
+    "start": 17348,
+    "end": 17445
+   },
+   {
+    "name": "Ig-like 103",
+    "start": 17449,
+    "end": 17536
+   },
+   {
+    "name": "Fibronectin type-III 27",
+    "start": 17545,
+    "end": 17640
+   },
+   {
+    "name": "Fibronectin type-III 28",
+    "start": 17646,
+    "end": 17741
+   },
+   {
+    "name": "Ig-like 104",
+    "start": 17745,
+    "end": 17834
+   },
+   {
+    "name": "Fibronectin type-III 29",
+    "start": 17842,
+    "end": 17935
+   },
+   {
+    "name": "Fibronectin type-III 30",
+    "start": 17941,
+    "end": 18036
+   },
+   {
+    "name": "Fibronectin type-III 31",
+    "start": 18042,
+    "end": 18139
+   },
+   {
+    "name": "Ig-like 105",
+    "start": 18143,
+    "end": 18228
+   },
+   {
+    "name": "Fibronectin type-III 32",
+    "start": 18239,
+    "end": 18333
+   },
+   {
+    "name": "Fibronectin type-III 33",
+    "start": 18339,
+    "end": 18431
+   },
+   {
+    "name": "Ig-like 106",
+    "start": 18435,
+    "end": 18526
+   },
+   {
+    "name": "Fibronectin type-III 34",
+    "start": 18533,
+    "end": 18632
+   },
+   {
+    "name": "Fibronectin type-III 35",
+    "start": 18633,
+    "end": 18727
+   },
+   {
+    "name": "Fibronectin type-III 36",
+    "start": 18733,
+    "end": 18829
+   },
+   {
+    "name": "Ig-like 107",
+    "start": 18833,
+    "end": 18924
+   },
+   {
+    "name": "Fibronectin type-III 37",
+    "start": 18931,
+    "end": 19025
+   },
+   {
+    "name": "Fibronectin type-III 38",
+    "start": 19030,
+    "end": 19124
+   },
+   {
+    "name": "Ig-like 108",
+    "start": 19128,
+    "end": 19219
+   },
+   {
+    "name": "Fibronectin type-III 39",
+    "start": 19226,
+    "end": 19321
+   },
+   {
+    "name": "Fibronectin type-III 40",
+    "start": 19325,
+    "end": 19420
+   },
+   {
+    "name": "Fibronectin type-III 41",
+    "start": 19426,
+    "end": 19527
+   },
+   {
+    "name": "Ig-like 109",
+    "start": 19531,
+    "end": 19617
+   },
+   {
+    "name": "Fibronectin type-III 42",
+    "start": 19628,
+    "end": 19722
+   },
+   {
+    "name": "Fibronectin type-III 43",
+    "start": 19728,
+    "end": 19823
+   },
+   {
+    "name": "Ig-like 110",
+    "start": 19826,
+    "end": 19914
+   },
+   {
+    "name": "Fibronectin type-III 44",
+    "start": 19921,
+    "end": 20017
+   },
+   {
+    "name": "Fibronectin type-III 45",
+    "start": 20018,
+    "end": 20116
+   },
+   {
+    "name": "Fibronectin type-III 46",
+    "start": 20119,
+    "end": 20217
+   },
+   {
+    "name": "Ig-like 111",
+    "start": 20220,
+    "end": 20311
+   },
+   {
+    "name": "Fibronectin type-III 47",
+    "start": 20318,
+    "end": 20411
+   },
+   {
+    "name": "Fibronectin type-III 48",
+    "start": 20417,
+    "end": 20512
+   },
+   {
+    "name": "Fibronectin type-III 49",
+    "start": 20518,
+    "end": 20613
+   },
+   {
+    "name": "Fibronectin type-III 50",
+    "start": 20716,
+    "end": 20813
+   },
+   {
+    "name": "Fibronectin type-III 51",
+    "start": 20814,
+    "end": 20908
+   },
+   {
+    "name": "Ig-like 112",
+    "start": 20893,
+    "end": 20996
+   },
+   {
+    "name": "Fibronectin type-III 52",
+    "start": 21006,
+    "end": 21101
+   },
+   {
+    "name": "Fibronectin type-III 53",
+    "start": 21105,
+    "end": 21200
+   },
+   {
+    "name": "Fibronectin type-III 54",
+    "start": 21203,
+    "end": 21299
+   },
+   {
+    "name": "Ig-like 113",
+    "start": 21303,
+    "end": 21395
+   },
+   {
+    "name": "Fibronectin type-III 55",
+    "start": 21402,
+    "end": 21495
+   },
+   {
+    "name": "Fibronectin type-III 56",
+    "start": 21501,
+    "end": 21596
+   },
+   {
+    "name": "Fibronectin type-III 57",
+    "start": 21602,
+    "end": 21697
+   },
+   {
+    "name": "Ig-like 114",
+    "start": 21701,
+    "end": 21793
+   },
+   {
+    "name": "Fibronectin type-III 58",
+    "start": 21797,
+    "end": 21891
+   },
+   {
+    "name": "Fibronectin type-III 59",
+    "start": 21894,
+    "end": 21986
+   },
+   {
+    "name": "Ig-like 115",
+    "start": 21990,
+    "end": 22083
+   },
+   {
+    "name": "Fibronectin type-III 60",
+    "start": 22088,
+    "end": 22182
+   },
+   {
+    "name": "Fibronectin type-III 61",
+    "start": 22188,
+    "end": 22283
+   },
+   {
+    "name": "Fibronectin type-III 62",
+    "start": 22286,
+    "end": 22382
+   },
+   {
+    "name": "Ig-like 116",
+    "start": 22386,
+    "end": 22477
+   },
+   {
+    "name": "Fibronectin type-III 63",
+    "start": 22484,
+    "end": 22578
+   },
+   {
+    "name": "Fibronectin type-III 64",
+    "start": 22584,
+    "end": 22679
+   },
+   {
+    "name": "Fibronectin type-III 65",
+    "start": 22685,
+    "end": 22781
+   },
+   {
+    "name": "Ig-like 117",
+    "start": 22785,
+    "end": 22874
+   },
+   {
+    "name": "Fibronectin type-III 66",
+    "start": 22881,
+    "end": 22976
+   },
+   {
+    "name": "Fibronectin type-III 67",
+    "start": 22978,
+    "end": 23071
+   },
+   {
+    "name": "Ig-like 118",
+    "start": 23075,
+    "end": 23163
+   },
+   {
+    "name": "Fibronectin type-III 68",
+    "start": 23170,
+    "end": 23264
+   },
+   {
+    "name": "Fibronectin type-III 69",
+    "start": 23270,
+    "end": 23364
+   },
+   {
+    "name": "Fibronectin type-III 70",
+    "start": 23368,
+    "end": 23463
+   },
+   {
+    "name": "Ig-like 119",
+    "start": 23468,
+    "end": 23555
+   },
+   {
+    "name": "Fibronectin type-III 71",
+    "start": 23566,
+    "end": 23660
+   },
+   {
+    "name": "Fibronectin type-III 72",
+    "start": 23666,
+    "end": 23761
+   },
+   {
+    "name": "Fibronectin type-III 73",
+    "start": 23767,
+    "end": 23863
+   },
+   {
+    "name": "Ig-like 120",
+    "start": 23867,
+    "end": 23954
+   },
+   {
+    "name": "Fibronectin type-III 74",
+    "start": 23963,
+    "end": 24057
+   },
+   {
+    "name": "Fibronectin type-III 75",
+    "start": 24060,
+    "end": 24153
+   },
+   {
+    "name": "Ig-like 121",
+    "start": 24157,
+    "end": 24241
+   },
+   {
+    "name": "Fibronectin type-III 76",
+    "start": 24252,
+    "end": 24346
+   },
+   {
+    "name": "Fibronectin type-III 77",
+    "start": 24352,
+    "end": 24446
+   },
+   {
+    "name": "Fibronectin type-III 78",
+    "start": 24450,
+    "end": 24546
+   },
+   {
+    "name": "Ig-like 122",
+    "start": 24550,
+    "end": 24641
+   },
+   {
+    "name": "Fibronectin type-III 79",
+    "start": 24648,
+    "end": 24742
+   },
+   {
+    "name": "Fibronectin type-III 80",
+    "start": 24748,
+    "end": 24843
+   },
+   {
+    "name": "Fibronectin type-III 81",
+    "start": 24849,
+    "end": 24945
+   },
+   {
+    "name": "Ig-like 123",
+    "start": 24949,
+    "end": 25038
+   },
+   {
+    "name": "Fibronectin type-III 82",
+    "start": 25045,
+    "end": 25139
+   },
+   {
+    "name": "Fibronectin type-III 83",
+    "start": 25142,
+    "end": 25235
+   },
+   {
+    "name": "Ig-like 124",
+    "start": 25239,
+    "end": 25325
+   },
+   {
+    "name": "Fibronectin type-III 84",
+    "start": 25335,
+    "end": 25428
+   },
+   {
+    "name": "Fibronectin type-III 85",
+    "start": 25434,
+    "end": 25529
+   },
+   {
+    "name": "Fibronectin type-III 86",
+    "start": 25532,
+    "end": 25627
+   },
+   {
+    "name": "Ig-like 125",
+    "start": 25632,
+    "end": 25722
+   },
+   {
+    "name": "Fibronectin type-III 87",
+    "start": 25731,
+    "end": 25825
+   },
+   {
+    "name": "Fibronectin type-III 88",
+    "start": 25831,
+    "end": 25926
+   },
+   {
+    "name": "Fibronectin type-III 89",
+    "start": 25932,
+    "end": 26028
+   },
+   {
+    "name": "Ig-like 126",
+    "start": 26032,
+    "end": 26121
+   },
+   {
+    "name": "Fibronectin type-III 90",
+    "start": 26128,
+    "end": 26222
+   },
+   {
+    "name": "Fibronectin type-III 91",
+    "start": 26225,
+    "end": 26318
+   },
+   {
+    "name": "Ig-like 127",
+    "start": 26322,
+    "end": 26410
+   },
+   {
+    "name": "Fibronectin type-III 92",
+    "start": 26417,
+    "end": 26510
+   },
+   {
+    "name": "Fibronectin type-III 93",
+    "start": 26516,
+    "end": 26611
+   },
+   {
+    "name": "Fibronectin type-III 94",
+    "start": 26614,
+    "end": 26710
+   },
+   {
+    "name": "Ig-like 128",
+    "start": 26714,
+    "end": 26801
+   },
+   {
+    "name": "Fibronectin type-III 95",
+    "start": 26812,
+    "end": 26906
+   },
+   {
+    "name": "Fibronectin type-III 96",
+    "start": 26912,
+    "end": 27007
+   },
+   {
+    "name": "Fibronectin type-III 97",
+    "start": 27013,
+    "end": 27107
+   },
+   {
+    "name": "Ig-like 129",
+    "start": 27101,
+    "end": 27196
+   },
+   {
+    "name": "Fibronectin type-III 98",
+    "start": 27205,
+    "end": 27296
+   },
+   {
+    "name": "Fibronectin type-III 99",
+    "start": 27302,
+    "end": 27392
+   },
+   {
+    "name": "Fibronectin type-III 100",
+    "start": 27499,
+    "end": 27593
+   },
+   {
+    "name": "Fibronectin type-III 101",
+    "start": 27599,
+    "end": 27694
+   },
+   {
+    "name": "Fibronectin type-III 102",
+    "start": 27697,
+    "end": 27793
+   },
+   {
+    "name": "Ig-like 130",
+    "start": 27797,
+    "end": 27888
+   },
+   {
+    "name": "Fibronectin type-III 103",
+    "start": 27895,
+    "end": 27989
+   },
+   {
+    "name": "Fibronectin type-III 104",
+    "start": 27995,
+    "end": 28090
+   },
+   {
+    "name": "Fibronectin type-III 105",
+    "start": 28096,
+    "end": 28192
+   },
+   {
+    "name": "Ig-like 131",
+    "start": 28196,
+    "end": 28286
+   },
+   {
+    "name": "Fibronectin type-III 106",
+    "start": 28295,
+    "end": 28389
+   },
+   {
+    "name": "Fibronectin type-III 107",
+    "start": 28392,
+    "end": 28484
+   },
+   {
+    "name": "Ig-like 132",
+    "start": 28488,
+    "end": 28577
+   },
+   {
+    "name": "Fibronectin type-III 108",
+    "start": 28583,
+    "end": 28680
+   },
+   {
+    "name": "Fibronectin type-III 109",
+    "start": 28686,
+    "end": 28781
+   },
+   {
+    "name": "Fibronectin type-III 110",
+    "start": 28784,
+    "end": 28879
+   },
+   {
+    "name": "Ig-like 133",
+    "start": 28882,
+    "end": 28974
+   },
+   {
+    "name": "Fibronectin type-III 111",
+    "start": 28979,
+    "end": 29071
+   },
+   {
+    "name": "Fibronectin type-III 112",
+    "start": 29081,
+    "end": 29177
+   },
+   {
+    "name": "Fibronectin type-III 113",
+    "start": 29180,
+    "end": 29278
+   },
+   {
+    "name": "Ig-like 134",
+    "start": 29282,
+    "end": 29367
+   },
+   {
+    "name": "Fibronectin type-III 114",
+    "start": 29378,
+    "end": 29473
+   },
+   {
+    "name": "Fibronectin type-III 115",
+    "start": 29475,
+    "end": 29568
+   },
+   {
+    "name": "Ig-like 135",
+    "start": 29568,
+    "end": 29663
+   },
+   {
+    "name": "Fibronectin type-III 116",
+    "start": 29670,
+    "end": 29764
+   },
+   {
+    "name": "Fibronectin type-III 117",
+    "start": 29770,
+    "end": 29865
+   },
+   {
+    "name": "Fibronectin type-III 118",
+    "start": 29868,
+    "end": 29967
+   },
+   {
+    "name": "Ig-like 136",
+    "start": 29971,
+    "end": 30059
+   },
+   {
+    "name": "Fibronectin type-III 119",
+    "start": 30070,
+    "end": 30163
+   },
+   {
+    "name": "Fibronectin type-III 120",
+    "start": 30169,
+    "end": 30265
+   },
+   {
+    "name": "Fibronectin type-III 121",
+    "start": 30271,
+    "end": 30367
+   },
+   {
+    "name": "Ig-like 137",
+    "start": 30371,
+    "end": 30460
+   },
+   {
+    "name": "Fibronectin type-III 122",
+    "start": 30467,
+    "end": 30561
+   },
+   {
+    "name": "Fibronectin type-III 123",
+    "start": 30564,
+    "end": 30658
+   },
+   {
+    "name": "Ig-like 138",
+    "start": 30663,
+    "end": 30754
+   },
+   {
+    "name": "Fibronectin type-III 124",
+    "start": 30761,
+    "end": 30855
+   },
+   {
+    "name": "Fibronectin type-III 125",
+    "start": 30861,
+    "end": 30956
+   },
+   {
+    "name": "Fibronectin type-III 126",
+    "start": 30962,
+    "end": 31058
+   },
+   {
+    "name": "Ig-like 139",
+    "start": 31061,
+    "end": 31150
+   },
+   {
+    "name": "Fibronectin type-III 127",
+    "start": 31158,
+    "end": 31254
+   },
+   {
+    "name": "Fibronectin type-III 128",
+    "start": 31258,
+    "end": 31354
+   },
+   {
+    "name": "Fibronectin type-III 129",
+    "start": 31360,
+    "end": 31455
+   },
+   {
+    "name": "Ig-like 140",
+    "start": 31460,
+    "end": 31548
+   },
+   {
+    "name": "Fibronectin type-III 130",
+    "start": 31653,
+    "end": 31748
+   },
+   {
+    "name": "Fibronectin type-III 131",
+    "start": 31754,
+    "end": 31849
+   },
+   {
+    "name": "Ig-like 141",
+    "start": 31855,
+    "end": 31945
+   },
+   {
+    "name": "Ig-like 142",
+    "start": 31955,
+    "end": 32046
+   },
+   {
+    "name": "Fibronectin type-III 132",
+    "start": 32051,
+    "end": 32144
+   },
+   {
+    "name": "Protein kinase",
+    "start": 32178,
+    "end": 32432
+   },
+   {
+    "name": "Ig-like 143",
+    "start": 32496,
+    "end": 32584
+   },
+   {
+    "name": "Ig-like 144",
+    "start": 32617,
+    "end": 32710
+   },
+   {
+    "name": "Ig-like 145",
+    "start": 32722,
+    "end": 32811
+   },
+   {
+    "name": "Ig-like 146",
+    "start": 33301,
+    "end": 33391
+   },
+   {
+    "name": "Ig-like 147",
+    "start": 33488,
+    "end": 33576
+   },
+   {
+    "name": "Ig-like 148",
+    "start": 33645,
+    "end": 33732
+   },
+   {
+    "name": "Ig-like 149",
+    "start": 33779,
+    "end": 33867
+   },
+   {
+    "name": "Ig-like 150",
+    "start": 33963,
+    "end": 34052
+   },
+   {
+    "name": "Ig-like 151",
+    "start": 34061,
+    "end": 34149
+   },
+   {
+    "name": "Ig-like 152",
+    "start": 34256,
+    "end": 34344
+   }
+  ]
+ },
+ "TTR": {
+  "accession": "P02766",
+  "length": 147,
+  "domains": []
+ },
+ "VHL": {
+  "accession": "P40337",
+  "length": 213,
+  "domains": []
+ },
+ "WT1": {
+  "accession": "P19544",
+  "length": 449,
+  "domains": [
+   {
+    "name": "C2H2-type 1",
+    "start": 323,
+    "end": 347
+   },
+   {
+    "name": "C2H2-type 2",
+    "start": 353,
+    "end": 377
+   },
+   {
+    "name": "C2H2-type 3",
+    "start": 383,
+    "end": 405
+   },
+   {
+    "name": "C2H2-type 4",
+    "start": 414,
+    "end": 438
+   }
+  ]
+ }
+}

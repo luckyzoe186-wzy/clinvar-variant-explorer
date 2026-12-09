@@ -1,0 +1,4 @@
+# Neutral slate accent, so widgets never borrow a classification color (e.g. red = pathogenic).
+[theme]
+base = "light"
+primaryColor = "#334155"
