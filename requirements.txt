@@ -1,6 +1,8 @@
-pandas>=2.2
+# Upper bounds stop a future major release from breaking the deployed app.
+# Tested with pandas 2.3 / 3.1, plotly 6.3 / 7.2, streamlit 1.51 / 1.68.
+pandas>=2.2,<4
 pyarrow>=15
-plotly>=5.20
-streamlit>=1.50
+plotly>=5.20,<8
+streamlit>=1.50,<2
 requests>=2.31
-scipy>=1.11
+scipy>=1.11,<2

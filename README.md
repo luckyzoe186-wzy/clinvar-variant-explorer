@@ -4,7 +4,8 @@ An interactive web app for exploring how genetic variants in a gene are classifi
 [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), where they fall in the protein, and
 how well reviewed those classifications are.
 
-**Live demo:** _coming soon (Streamlit Community Cloud)_
+**Live demo:** https://clinvar-variant-explorer.streamlit.app/ (hosted on Streamlit Community Cloud;
+the app may take ~30 s to wake up if nobody has opened it recently)
 
 <!-- Screenshots: add after deployment
 ![Overview](docs/screenshot_overview.png)
