@@ -42,4 +42,8 @@ GENES = sorted(GENE_CATEGORY)
 # Buttons shown under the search box.
 EXAMPLE_GENES = ["FBN1", "BRCA1", "TP53", "MYH7", "LDLR"]
 
+# Phase 2 (AlphaMissense) is precomputed for these genes only, to keep
+# the deployed data small. One or more per disease area, including the examples.
+PREDICTOR_GENES = ["BRCA1", "TP53", "FBN1", "MYH7", "LDLR"]
+
 assert len(GENES) == 84, len(GENES)

@@ -44,6 +44,9 @@ RAW_COLUMNS = [
     "Start",
     "ReviewStatus",
     "NumberSubmitters",
+    "PositionVCF",          # VCF-style coordinates: used to join predictor scores
+    "ReferenceAlleleVCF",
+    "AlternateAlleleVCF",
 ]
 
 # Display order used everywhere in the app (legends, stacked bars, tables).
@@ -245,6 +248,11 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     out["variant_type"] = df["Type"]
     out["chromosome"] = df["Chromosome"]
     out["position_grch38"] = pd.to_numeric(df["Start"], errors="coerce").astype("Int64")
+    # Exact genomic allele (chrom, pos, ref, alt): the reliable key for joining
+    # AlphaMissense scores, since protein numbering can differ between isoforms.
+    out["pos_vcf"] = pd.to_numeric(df["PositionVCF"], errors="coerce").astype("Int64")
+    out["ref_vcf"] = df["ReferenceAlleleVCF"].replace("na", None)
+    out["alt_vcf"] = df["AlternateAlleleVCF"].replace("na", None)
 
     # Map each *unique* raw string once, then broadcast: far faster than
     # calling the function on millions of rows.

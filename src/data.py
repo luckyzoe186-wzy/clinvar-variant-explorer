@@ -13,6 +13,7 @@ PROCESSED = Path(__file__).resolve().parents[1] / "data" / "processed"
 VARIANTS_PATH = PROCESSED / "clinvar_variants.parquet"
 DOMAINS_PATH = PROCESSED / "uniprot_domains.json"
 METADATA_PATH = PROCESSED / "metadata.json"
+SCORES_PATH = PROCESSED / "predictor_scores.parquet"
 
 # Consequences that change the protein sequence: the only ones that can be
 # placed on an amino-acid axis in the lollipop plot.
@@ -27,6 +28,11 @@ def load_variants() -> pd.DataFrame:
 
 def load_domains() -> dict:
     return json.loads(DOMAINS_PATH.read_text()) if DOMAINS_PATH.exists() else {}
+
+
+def load_scores() -> pd.DataFrame:
+    """AlphaMissense scores (Phase 2), precomputed for a few genes."""
+    return pd.read_parquet(SCORES_PATH)
 
 
 def load_metadata() -> dict:

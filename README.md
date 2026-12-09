@@ -26,6 +26,15 @@ Pick one of the 84 genes on the ACMG Secondary Findings list (e.g. FBN1, BRCA1, 
 
 Each chart has a one-sentence takeaway that is computed from the data, so it stays accurate for every gene.
 
+### AlphaMissense tab (BRCA1, TP53, FBN1, MYH7, LDLR)
+
+| View | Question it answers |
+|---|---|
+| Violin + box plot, Mann-Whitney U | Do AlphaMissense scores separate P/LP from B/LB variants? (Bonferroni-corrected p, AUC) |
+| Confusion matrix | How do AlphaMissense's published classes (likely benign / ambiguous / likely pathogenic) line up with ClinVar? |
+| Score along the protein | Where do high-scoring variants, including VUS, fall relative to protein domains? |
+| Calibration plot | Of variants scored around 0.8, what fraction are actually P/LP? (95% Wilson CIs) |
+
 ## Run locally
 
 ```bash
@@ -43,6 +52,8 @@ The processed data (`data/processed/`, ~13 MB) is included, so the app runs with
 python -m src.download_clinvar       # ~440 MB → data/raw/ (gitignored)
 python -m src.preprocess_clinvar     # → data/processed/clinvar_variants.parquet
 python -m src.fetch_uniprot          # → data/processed/uniprot_domains.json
+python -m src.download_predictors    # ~640 MB AlphaMissense → data/raw/
+python -m src.preprocess_predictors  # → data/processed/predictor_scores.parquet (~330 KB)
 python -m pytest -q                  # unit tests for the cleaning rules
 ```
 
@@ -63,6 +74,15 @@ python -m pytest -q                  # unit tests for the cleaning rules
 
 The lollipop plot uses each gene's most common transcript (normally MANE Select), because residue numbers differ between isoforms.
 
+`src/preprocess_predictors.py` streams the genome-wide AlphaMissense file (~70 million rows) in chunks and
+keeps only ClinVar missense SNVs in five genes. Scores are joined on the exact genomic allele
+(chromosome, GRCh38 position, ref, alt) **and** a matching amino-acid change, rather than on protein
+position, which depends on the isoform. 17,508 of 17,509 variants matched.
+
+Statistics (`src/stats.py`): two-sided Mann-Whitney U tests (scores are bounded and skewed, so no
+normality assumption) with Bonferroni correction for three pairwise comparisons, AUC as effect size,
+and 95% Wilson intervals for calibration bins.
+
 ## Project structure
 
 ```
@@ -72,10 +92,14 @@ src/
   download_clinvar.py     fetch raw ClinVar file
   preprocess_clinvar.py   cleaning pipeline (pure, unit-tested functions)
   fetch_uniprot.py        protein lengths + domains from the UniProt REST API
+  download_predictors.py  fetch AlphaMissense genome-wide scores
+  preprocess_predictors.py  join AlphaMissense scores to ClinVar missense variants
+  stats.py                Mann-Whitney U, confusion matrix, calibration (unit-tested)
+  plots_predictors.py     Phase 2 Plotly figures
   data.py                 load processed files, per-gene helpers
   plots.py                one Plotly figure function per chart
   takeaways.py            data-driven one-sentence captions
-tests/                    pytest tests for the cleaning rules
+tests/                    pytest tests for the cleaning rules and statistics
 data/processed/           small app-ready files (committed)
 data/raw/                 raw downloads (gitignored)
 ```
@@ -94,6 +118,9 @@ data/raw/                 raw downloads (gitignored)
 - **ClinVar**: Landrum MJ, et al. ClinVar: improvements to accessing data. *Nucleic Acids Res.* 2020;48(D1):D835–D844.
   Data from `ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz` (release date shown in the app sidebar).
 - **UniProt**: The UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2025. *Nucleic Acids Res.* 2025;53(D1):D609–D617.
+- **AlphaMissense** (CC BY 4.0): Cheng J, et al. Accurate proteome-wide missense variant effect prediction with
+  AlphaMissense. *Science.* 2023;381:eadg7492. Scores from [Zenodo record 10813168](https://zenodo.org/records/10813168);
+  this repo contains an extract for five genes only.
 - **ACMG SF gene list**: Miller DT, et al. ACMG SF v3.2 list for reporting of secondary findings in clinical exome and genome sequencing.
   *Genet Med.* 2023;25(8):100866 (PMID 37347242); v3.3 update: Lee K, et al. *Genet Med.* 2025 (PMID 40568962).
 
@@ -109,3 +136,9 @@ All data used is public. No private, unpublished or controlled-access data is in
 - `LastEvaluated` is the date of the most recent review, not first submission, so the trend chart over-represents recent years.
 - UniProt's canonical isoform can differ from ClinVar's transcript (notably TTN and WT1), so domain positions may be offset for those genes.
 - Only variants assigned to a single gene are included; large multi-gene copy-number variants are excluded.
+- **Predictor results are partly circular.** AlphaMissense's thresholds were tuned using ClinVar, so its
+  agreement with ClinVar here likely overstates performance on genuinely new variants.
+- Calibration reflects ClinVar's mix of submitted variants (e.g. very few benign missense variants in some genes),
+  not true population risk.
+- AlphaMissense scores are included for five genes only. REVEL was considered but left out because its terms
+  do not address redistribution.

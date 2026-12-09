@@ -75,3 +75,48 @@ def trend(gdf: pd.DataFrame) -> str:
         f"{_pct(recent, len(years))} of dated variants were last evaluated in the past five years "
         f"({int(years.max()) - 4}–{int(years.max())}), because re-reviewing a variant moves its date forward."
     )
+
+
+# ---------------------------------------------------------------------------
+# Phase 2: predictor scores
+# ---------------------------------------------------------------------------
+def violins(scores: pd.DataFrame) -> str:
+    from src import stats  # local import keeps Phase 1 free of the scipy dependency
+    mw = stats.mann_whitney(scores, "am_score")
+    r = mw[(mw["group_1"] == stats.PLP) & (mw["group_2"] == stats.BLB)]
+    if r.empty or pd.isna(r.iloc[0].get("auc")):
+        return "Too few benign or pathogenic variants to compare score distributions."
+    auc = r.iloc[0]["auc"]
+    return (f"A randomly chosen P/LP variant outscores a random B/LB variant {auc:.0%} of the time "
+            f"(AUC {auc:.2f}), while VUS are spread across the full score range.")
+
+
+def along_protein(scores: pd.DataFrame) -> str:
+    from src import stats
+    vus = scores[scores["classification"] == stats.VUS]
+    if vus.empty:
+        return "No VUS with scores in this gene."
+    high = (vus["am_score"] > stats.AM_THRESHOLDS[1]).sum()
+    return (f"{high:,} of {len(vus):,} VUS ({_pct(high, len(vus))}) score above the likely-pathogenic "
+            f"threshold; these are candidates for re-review, not conclusions.")
+
+
+def confusion(cm: pd.DataFrame) -> str:
+    from src import stats
+    m = stats.confusion_metrics(cm)
+    if not m["n"]:
+        return "No classified variants have AlphaMissense scores."
+    return (f"Among confident calls, AlphaMissense flags {m['sensitivity']:.0%} of P/LP variants as likely "
+            f"pathogenic and {m['specificity']:.0%} of B/LB as likely benign; {m['ambiguous_rate']:.0%} "
+            f"of variants fall in the ambiguous middle band.")
+
+
+def calibration(scores: pd.DataFrame) -> str:
+    from src import stats
+    cal = stats.calibration(scores, "am_score")
+    if len(cal) < 2:
+        return "Too few classified variants to assess calibration."
+    lo, hi = cal.iloc[0], cal.iloc[-1]
+    return (f"The observed pathogenic fraction rises from {lo['observed']:.0%} in the lowest score bin "
+            f"to {hi['observed']:.0%} in the highest, but these fractions also reflect ClinVar's mix "
+            f"of submitted variants, not true population risk.")
